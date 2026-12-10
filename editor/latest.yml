@@ -1,8 +1,8 @@
-version: 1.18.0
+version: 1.21.0
 files:
-  - url: https://github.com/Baliiano/baliz-releases/releases/download/editor-v1.18.0/Baliz-Editor-Setup-1.18.0.exe
-    sha512: HK5ktGZlXdwRKNYoR8unH/+l2TIq682sqAhreLcInCDOrM1vUQMXB3dg/HCX8A+ZqIIiNfMe4VmcGjpoyAUpjg==
-    size: 290704997
-path: https://github.com/Baliiano/baliz-releases/releases/download/editor-v1.18.0/Baliz-Editor-Setup-1.18.0.exe
-sha512: HK5ktGZlXdwRKNYoR8unH/+l2TIq682sqAhreLcInCDOrM1vUQMXB3dg/HCX8A+ZqIIiNfMe4VmcGjpoyAUpjg==
-releaseDate: '2026-12-07T14:04:48.511Z'
+  - url: https://github.com/Baliiano/baliz-releases/releases/download/editor-v1.21.0/Baliz-Editor-Setup-1.21.0.exe
+    sha512: Ka9EB6CebuTL6tN+cReLZiaUlo2aUbK+s+tg7QWilIc3Bb8t0p1anEm2qb/6xkH7AxRMRFJuWk/6AREPISBrjA==
+    size: 290926533
+path: https://github.com/Baliiano/baliz-releases/releases/download/editor-v1.21.0/Baliz-Editor-Setup-1.21.0.exe
+sha512: Ka9EB6CebuTL6tN+cReLZiaUlo2aUbK+s+tg7QWilIc3Bb8t0p1anEm2qb/6xkH7AxRMRFJuWk/6AREPISBrjA==
+releaseDate: '2026-12-10T04:20:56.158Z'
